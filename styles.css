@@ -119,8 +119,9 @@ aside img{
 
 
 .list-h2 {
-    font-size: 10pt;
-    text-decoration: dotted;
+    font-size: 9pt;
+    font-style: oblique;
+    /* color: yellow; */
 }
 
 .list-h2:link {
