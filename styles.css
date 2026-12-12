@@ -458,3 +458,62 @@ model-viewer {
 #ar-button:focus-visible {
   outline: 1px solid #4285f4;
 }
+
+/* ~ ~ ~ posters grid ~ ~ ~ */
+
+.flex-grid-4 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin-top: 45px;
+}
+
+.poster {
+    display: flex;
+    align-items: flex-start;
+    gap: 23px;
+}
+
+.poster img {
+    display: block;
+    width: 330px;
+    height: auto;
+}
+
+.poster-info {
+    flex: 0 0 200px;
+}
+
+.poster-info h3 {
+    font-size: 24px;
+    font-weight: normal;
+    margin: 0;
+}
+
+.poster-info p {
+    font-size: 16px;
+    line-height: 1.3;
+    letter-spacing: 0;
+    margin: 0 0 1.3em 0;
+}
+
+.poster-info p.tags {
+    white-space: nowrap;
+}
+
+/* ~ ~ ~ tags ~ ~ ~ */
+
+.tag {
+    display: inline-block;
+    padding: 0 8px;
+    margin-right: 4px;
+    background-color: #e8e63a;
+    color: black;
+    font-style: italic;
+    line-height: 1.3;
+    border-radius: 6px;
+}
+
+.tag-white {
+    background-color: white;
+}
