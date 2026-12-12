@@ -517,3 +517,123 @@ model-viewer {
 .tag-white {
     background-color: white;
 }
+
+/* ~ ~ ~ client work: one block per project, one row of layouts ~ ~ ~ */
+
+.org {
+    margin: 0 30px 60px 59px;
+}
+
+.org-heading {
+    font-size: 28px;
+    margin: 30px 0 6px 0;
+}
+
+.org-intro {
+    max-width: 640px;
+    font-size: 16px;
+    line-height: 1.3;
+    letter-spacing: 0;
+    margin: 0 0 24px 0;
+}
+
+.project {
+    border-top: 1px solid #555;
+    padding: 20px 0 36px 0;
+}
+
+.project-header {
+    display: flex;
+    align-items: baseline;
+    gap: 16px;
+    margin-bottom: 14px;
+}
+
+.project-header h3 {
+    font-size: 24px;
+    font-weight: normal;
+    margin: 0;
+}
+
+.project-header p {
+    font-size: 14px;
+    letter-spacing: 0;
+    margin: 0;
+}
+
+/* row of layouts: each width is proportional to its aspect ratio,
+   so every image ends up the same height */
+.flex-grid-5 {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    margin: 0;
+    padding: 0;
+}
+
+.layout {
+    margin: 0;
+    min-width: 0;
+}
+
+.layout img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.layout figcaption {
+    margin-top: 8px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 4px;
+}
+
+.r-4x5   { flex: 0.8 1 0; }
+.r-16x9  { flex: 1.778 1 0; }
+.r-11x17 { flex: 0.647 1 0; }
+.r-8x11  { flex: 0.773 1 0; }
+
+/* ~ ~ ~ graphic design landing: three categories, image grows on hover ~ ~ ~ */
+
+.flex-grid-6 {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    margin: 120px 30px 60px 30px;
+}
+
+.category {
+    display: block;
+    text-decoration: none;
+    color: white;
+}
+
+.category-frame {
+    height: 260px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.category-frame img {
+    display: block;
+    height: auto;
+    transition: transform .25s ease;
+}
+
+.category:hover .category-frame img,
+.category:focus-visible .category-frame img {
+    transform: scale(1.08);
+}
+
+.cat-square img { width: 200px; }
+.cat-tall img   { width: 200px; }
+.cat-wide img   { width: 356px; }
+
+.category h3 {
+    font-size: 24px;
+    font-weight: normal;
+    text-align: center;
+    margin: 24px 0 0 0;
+}
