@@ -55,7 +55,7 @@ h3 {
     font-family: monospace;
     font-style: bold;
     font-size: 20px;
-    margin: 0px;
+    margin: 5px 0 5px 0;
 }
 
 /* ------- SIDE MENU STYLES ----------- */
@@ -206,7 +206,6 @@ article {
 /* ZINES  */
 .flex-grid {
     display: grid;
-    grid-auto-rows: 1fr;
     grid-template-columns: 1fr 1fr 1fr;
 
 }
@@ -229,9 +228,7 @@ article {
 /* PRINTS  */
 .flex-grid-2 {
     display: grid;
-    grid-auto-rows: 1fr;
     grid-template-columns: 1fr 1fr 1fr 1fr;
-
 }
 
 .flex-grid-2 > * {
@@ -308,13 +305,16 @@ article {
 }
 
 
-
-
 /*  Rollover image styles  */
   .figure {
-    /* margin: 12px; */
     position: relative;
-    max-width: 100%;
+    max-width: 300px;
+    height: auto;
+    width: fit-content;
+  }
+
+ .image-main {
+    max-width:100%;
   }
 
   .figure img.image-hover {
@@ -326,10 +326,13 @@ article {
     object-fit: contain;
     opacity: 0;
     transition: opacity .2s;
+    max-height:100%; 
+    max-width:100%;
   }
   .figure:hover img.image-hover {
     opacity: 1;
   }
+
 
 /* ------- FOOTER STYLES ----------- */
 
@@ -382,11 +385,6 @@ a:active {
 .z3 {
     width: 300px;
     height: auto;
-}
-
-.pg { /* pg = print grid */
-    height: 300px;
-    width: auto;
 }
 
 /*------------AR BS ------------------ */
