@@ -201,48 +201,74 @@ article {
     left: 0px;
 }
 
-/* ~ ~ ~ grid ~ ~ ~ */
+/* ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ flex grids  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~  */
 
-/* ZINES  */
-.flex-grid {
+/* ---------- ZINES ------- */
+.zines-grid {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
-
 }
 
-.flex-grid > * {
+.zines-grid > * {
     padding: 1rem;
     margin-left: 12px;
     margin-right: 12px;}
 
-.flex-grid > * p {
+.zines-grid > * p {
     margin: 0px;
-    
 }
 
-/* .flex-grid > * img {
-    margin: 12px;
-    
-} */
 
-/* PRINTS  */
-.flex-grid-2 {
+/* -------- PRINTS ----------- */
+
+.prints-grid {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr;
 }
 
-.flex-grid-2 > * {
+.prints-grid > * {
     padding: 1rem;
     margin-left: 12px;
     margin-right: 12px;}
 
-.flex-grid-2 > * p {
+.prints-grid > * p {
+    margin: 0px;
+}
+
+/*-------- INTERACTIVE ART -------- */
+
+.interactive-art-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-content: center;
+    padding: 0 10% 0 10%;
+}
+
+.interactive-art-grid > * {
+    padding: 1rem;
+    /* margin-left: 16%;
+    margin-right: 20%  */
+
+}
+
+.interactive-art-grid > * p {
     margin: 0px;
     
 }
-/* ALBUMS  */
 
-/* ~ ~ ~ albums mosaic (scoped to main.albums so prints.html is untouched) ~ ~ ~ */
+.interactive-art-figure {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+  }
+
+/* .interactive-art-grid > * img {
+    aspect-ratio: 16 / 9;
+    position: relative;
+    overflow: hidden;
+} */
+
+/* ------- ALBUMS -----------8yuf fy w */
 
 .albums .flex-grid-3 {
     display: grid;
@@ -359,7 +385,7 @@ article {
     padding-top: 36px;
     position: relative;
     overflow: hidden;
-    background: #100e0e;
+    background: black;
     box-sizing: border-box;
 }
 
@@ -470,13 +496,13 @@ article {
     display: inline-block;
     padding: 1px 7px;
     border-radius: 8px;
-    background: #f5f9e9;
-    color: #100e0e;
+    background: white;
+    color: black;
     font-style: normal;
 }
 
 .poster-tags .yellow-tag {
-    background: #eff52d;
+    background: yellow;
 }
 
 /* Yellow navigation arrows */
@@ -502,8 +528,8 @@ article {
 .gallery-arrow span {
     width: 29px;
     height: 29px;
-    border-top: 9px solid #eff52d;
-    border-right: 9px solid #eff52d;
+    border-top: 9px solid yellow;
+    border-right: 9px solid yellow;
     border-radius: 5px;
     transition: transform 0.2s ease;
 }
@@ -594,7 +620,6 @@ article {
 }
 
 
-
 /*  ------- Rollover image styles  ---------*/
   .figure {
     position: relative;
@@ -652,6 +677,7 @@ a:hover {
 a:active {
     color: magenta;
 }
+
 
 /* ------- MORE STYLES ----------- */
 .interview {
@@ -844,49 +870,6 @@ model-viewer {
 .r-11x17 { flex: 0.647 1 0; }
 .r-8x11  { flex: 0.773 1 0; }
 
-/* ~ ~ ~ graphic design landing: three categories, image grows on hover ~ ~ ~ */
-
-.flex-grid-6 {
-    display: flex;
-    justify-content: space-around;
-    align-items: flex-start;
-    margin: 120px 30px 60px 30px;
-}
-
-.category {
-    display: block;
-    text-decoration: none;
-    color: white;
-}
-
-.category-frame {
-    height: 260px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-.category-frame img {
-    display: block;
-    height: auto;
-    transition: transform .25s ease;
-}
-
-.category:hover .category-frame img,
-.category:focus-visible .category-frame img {
-    transform: scale(1.08);
-}
-
-.cat-square img { width: 200px; }
-.cat-tall img   { width: 200px; }
-.cat-wide img   { width: 356px; }
-
-.category h3 {
-    font-size: 24px;
-    font-weight: normal;
-    text-align: center;
-    margin: 24px 0 0 0;
-}
 
 /* ~ ~ ~ individual print pages: images left, title and info right ~ ~ ~ */
 
