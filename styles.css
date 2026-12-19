@@ -257,6 +257,7 @@ article {
 }
 
 .interactive-art-figure {
+    flex: grow;
     position: relative;
     aspect-ratio: 16 / 9;
     overflow: hidden;
