@@ -239,35 +239,66 @@ article {
 
 .interactive-art-grid {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    justify-content: center;
-    padding: 0 10% 0 10%;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 16px;
+    row-gap: 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 30px 60px 30px;
 }
 
 .interactive-art-grid > * {
-    padding: 1rem;
-    /* margin-left: 16%;
-    margin-right: 20%  */
-
+    min-width: 0;
 }
 
-.interactive-art-grid > * p {
-    margin: 0px;
-    
+.interactive-art-grid > * a {
+    display: block;
+    text-decoration: none;
 }
 
 .interactive-art-figure {
-    flex: grow;
     position: relative;
+    width: 100%;
     aspect-ratio: 16 / 9;
     overflow: hidden;
-  }
+}
 
-/* .interactive-art-grid > * img {
-    aspect-ratio: 16 / 9;
-    position: relative;
-    overflow: hidden;
-} */
+.interactive-art-figure img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* hover image sits on top of the main image and fades in */
+.interactive-art-figure img.image-hover {
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    transition: opacity .2s;
+}
+
+.interactive-art-figure:hover img.image-hover {
+    opacity: 1;
+}
+
+/* caption: plain title, year underneath */
+.interactive-art-grid h3 {
+    font-size: 16px;
+    font-weight: normal;
+    margin: 8px 0 0 0;
+    padding: 0;
+}
+
+.interactive-art-grid > * p {
+    margin: 2px 0 0 0;
+    font-size: 14px;
+}
+
+.interactive-art-grid > * p em {
+    font-style: normal;
+}
 
 /* ------- ALBUMS -----------8yuf fy w */
 
